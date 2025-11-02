@@ -1,0 +1,3 @@
+/home/monyuy/cpp_projects/my_cpp_template/build/CMakeFiles/my_cpp_app.dir
+/home/monyuy/cpp_projects/my_cpp_template/build/CMakeFiles/edit_cache.dir
+/home/monyuy/cpp_projects/my_cpp_template/build/CMakeFiles/rebuild_cache.dir
