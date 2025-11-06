@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.10)
-project(MyCppTemplate)
+project(number_guess_game)
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
@@ -8,4 +8,4 @@ include_directories(include)
 
 file(GLOB SOURCES "src/*.cpp")
 
-add_executable(my_cpp_app ${SOURCES})
+add_executable(number_guess_game src/main.cpp)
