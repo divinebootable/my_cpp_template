@@ -1,6 +1,5 @@
 #include <iostream>
 #include <vector>
-
 using namespace std;
 
 int main() {
@@ -13,4 +12,7 @@ int main() {
         tasks.push_back(task);
     }
 
+    cout << "Your tasks:\n";
+    for (auto &t : tasks)
+        cout << "- " << t << endl;
 }
