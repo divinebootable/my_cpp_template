@@ -1,10 +1,10 @@
 #include <iostream>
-#include "player.h"
+#include <vector>
 
 using namespace std;
 
 int main() {
-    Player hero("Knight", 100);
-    hero.showStatus();
-    return 0;
+    vector<string> task;
+    string task;
+    
 }
